@@ -6,5 +6,5 @@
         <item>Information Systems</item>
         <item>Computer Engineering</item>
     </string-array>
-
+    <string name="notification_rationale">KampusGo needs permission to show a note on the shade. The note is still saved.</string>
 </resources>
