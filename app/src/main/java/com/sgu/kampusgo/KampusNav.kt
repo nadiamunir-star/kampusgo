@@ -108,6 +108,7 @@ fun KampusApp(modifier: Modifier = Modifier) {
                         .verticalScroll(rememberScrollState())
                 ) {
                     ProfileForm(modifier = Modifier.padding(24.dp))
+                    CampusCheckIn(modifier = Modifier.padding(horizontal = 24.dp))
                 }
             }
         }
